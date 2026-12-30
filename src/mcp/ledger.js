@@ -38,7 +38,6 @@ class Ledger {
       replaceFileSync(this.file, JSON.stringify({ version: 1, entries: [...this.entries.values()] }));
       return true;
     } catch {
-      this.failed = true;
       return false;
     }
   }
